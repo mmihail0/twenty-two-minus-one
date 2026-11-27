@@ -1,5 +1,3 @@
-# school project from march 2026
-
 built in python 1.12.10 with pygame, a .exe is available as of prototype 5 <br>
 <br>
 if the sprites dont work then the game will resort to preset designs created in pygame itself
